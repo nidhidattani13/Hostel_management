@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Environment files
+.env
+.env.local
+
+# OS / Editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime files
+pids/
+*.pid
+
+# Optional npm cache
+.npm
